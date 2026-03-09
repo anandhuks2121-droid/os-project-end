@@ -1,0 +1,273 @@
+[23:32, 09/03/2026] Anandhu Ks: include <stdio.h>
+
+#include <string.h>
+
+struct Process {
+
+char pid[10];
+
+int at:
+
+int bt;
+
+int pr;
+
+int wt;
+
+int tat:
+
+int completed;
+
+int main() {
+
+int n;
+
+printf("Enter number of processes: ");
+
+scanf("%d", &n);
+
+struct Process p[n];
+
+printf("Enter Process ID, Arrival Time, Burst Time and Priority\n");
+
+printf("(Higher value means higher priority)\n");
+
+for(int i = 0; i< n; i++) {
+
+printf("Process %d: ", i+1);
+
+scanf("%s %d %d %d", p[i].pid, &p[i].at, &p[i].bt, &p[i].pr);
+
+p[i].completed = 0;
+
+int completed = 0, time = 0:
+
+float total_wt = 0, total_tat = 0;
+
+while(completed < n) {
+
+int idx =-1;
+
+int max_pr =-1;
+
+for(int i = 0; i< n; i++) {
+
+if(p[i].at <= time && p[i].completed == 0) {
+
+if(p[i].pr > max_pr) {
+
+max_pr = p[i].pr;
+[23:33, 09/03/2026] Anandhu Ks: while(completed < n) {
+
+int idx =-1;
+
+int max_pr =-1;
+
+for(int i = 0; i<n; i++) {
+
+if(p[i].at <= time && p[i].completed == 0) {
+
+if(p[i].pr > max_pr) {
+
+max_pr = p[i].pr;
+
+}
+
+}
+
+!! = xp!
+
+if(idx == -1) {
+
+time++:
+
+else {
+
+int start = time;
+
+int completion = start + p[idx].bt;
+
+p[idx].wt = start - p[idx].at;
+
+p[idx].tat = completion - p[idx].at;
+
+time = completion;
+
+p[idx].completed = 1;
+
+completed++;
+
+total_wt += p[idx].wt;
+
+total_tat += p[idx].tat;
+
+printf("\nWaiting Time:\n");
+
+for(int i = 0; i < n; i++) {
+
+printf("%s %d\n", p[i].pid, p[i].wt);
+
+} printf("\nTurnaround Time:\n");
+
+for(int i = 0; i < n; i++) { printf("%s %d\n", p[i].pid, p[i].tat);
+
+printf("\nAverage Waiting Time: %.2f\n", total_wt/n);
+
+printf("Average Turnaround Time: %.2f\n", total_tat / n);
+
+return 0;
+
+OUTPUT
+[23:36, 09/03/2026] Anandhu Ks: }
+
+}
+
+!! = xp!
+
+if(idx == -1) {
+
+time++:
+
+else {
+
+int start = time;
+
+int completion = start + p[idx].bt;
+
+p[idx].wt = start - p[idx].at;
+
+p[idx].tat = completion - p[idx].at;
+
+time = completion;
+
+p[idx].completed = 1;
+
+completed++;
+
+total_wt += p[idx].wt;
+
+total_tat += p[idx].tat;
+
+printf("\nWaiting Time:\n");
+
+for(int i = 0; i < n; i++) {
+
+printf("%s %d\n", p[i].pid, p[i].wt);
+
+} printf("\nTurnaround Time:\n");
+
+for(int i = 0; i < n; i++) { printf("%s %d\n", p[i].pid, p[i].tat);
+
+printf("\nAverage Waiting Time: %.2f\n", total_wt/n);
+
+printf("Average Turnaround Time: %.2f\n", total_tat / n);
+
+return 0;
+
+OUTPUT
+[23:36, 09/03/2026] Anandhu Ks: include <stdio.h>
+
+#include <string.h>
+
+struct Process {
+
+char pid[10];
+
+int at:
+
+int bt;
+
+int pr;
+
+int wt;
+
+int tat:
+
+int completed;
+
+int main() {
+
+int n;
+
+printf("Enter number of processes: ");
+
+scanf("%d", &n);
+
+struct Process p[n];
+
+printf("Enter Process ID, Arrival Time, Burst Time and Priority\n");
+
+printf("(Higher value means higher priority)\n");
+
+for(int i = 0; i< n; i++) {
+
+printf("Process %d: ", i+1);
+
+scanf("%s %d %d %d", p[i].pid, &p[i].at, &p[i].bt, &p[i].pr);
+
+p[i].completed = 0;
+
+int completed = 0, time = 0:
+
+float total_wt = 0, total_tat = 0;
+
+while(completed < n) {
+
+int idx =-1;
+
+int max_pr =-1;
+
+for(int i = 0; i< n; i++) {
+
+if(p[i].at <= time && p[i].completed == 0) {
+
+if(p[i].pr > max_pr) {
+
+max_pr = p[i].pr;
+}
+
+}
+
+!! = xp!
+
+if(idx == -1) {
+
+time++:
+
+else {
+
+int start = time;
+
+int completion = start + p[idx].bt;
+
+p[idx].wt = start - p[idx].at;
+
+p[idx].tat = completion - p[idx].at;
+
+time = completion;
+
+p[idx].completed = 1;
+
+completed++;
+
+total_wt += p[idx].wt;
+
+total_tat += p[idx].tat;
+
+printf("\nWaiting Time:\n");
+
+for(int i = 0; i < n; i++) {
+
+printf("%s %d\n", p[i].pid, p[i].wt);
+
+} printf("\nTurnaround Time:\n");
+
+for(int i = 0; i < n; i++) { printf("%s %d\n", p[i].pid, p[i].tat);
+
+printf("\nAverage Waiting Time: %.2f\n", total_wt/n);
+
+printf("Average Turnaround Time: %.2f\n", total_tat / n);
+
+return 0;
+
+OUTPUT
